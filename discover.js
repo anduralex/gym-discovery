@@ -62,7 +62,7 @@ somn, recuperare, sanatate generala cu impact practic). Evita politica sanitara,
 Ordoneaza-le de la cea mai importanta. Prefera surse diferite (sursa e intre paranteze drepte). Pentru fiecare: i = numarul stirii din lista, b = fraza principala (titlu clar, scurt),
 p = rezumatul stirii in 2-3 fraze (35-50 de cuvinte), din care cititorul intelege complet ideea fara sa deschida
 articolul: ce s-a descoperit sau ce s-a spus, la cine / pe ce studiu, cifrele importante si ce inseamna practic. Scrie b si p in romana FARA diacritice, in engleza si in franceza.
-Nu inventa nimic in afara de ce reiese din titlu si descriere. Scrie corect gramatical, fara greseli de tipar.
+Nu inventa nimic in afara de ce reiese din titlu si descriere. Scrie corect gramatical, fara greseli de tipar. Adreseaza-te cititorului cu "tu" (nu cu "dumneavoastra").
 Raspunde DOAR cu JSON: {"items":[{"i":0,"b":{"ro":"","en":"","fr":""},"p":{"ro":"","en":"","fr":""}}]}
 
 ` + list.map((x, i) => i + '. [' + x.src + '] ' + x.title + (x.desc ? ' — ' + x.desc : '')).join('\n');
