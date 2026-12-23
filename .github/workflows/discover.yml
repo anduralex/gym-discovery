@@ -5,6 +5,8 @@ on:
   schedule:
     - cron: '0 2 * * *'   # 02:00 UTC = 04:00 iarna / 05:00 vara (ora Romaniei)
   workflow_dispatch: {}    # pornire manuala din pagina Actions
+  push:
+    paths: ['discover.js', '.github/workflows/discover.yml']   # test automat cand se schimba scriptul
 permissions:
   contents: write
 jobs:
