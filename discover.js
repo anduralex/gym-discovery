@@ -48,7 +48,7 @@ const tag = (x, t) => { const m = x.match(new RegExp('<' + t + '(?:\\s[^>]*)?>([
 function parseRss(xml, src, now) {
   return (xml.match(/<item[\s>][\s\S]*?<\/item>/gi) || []).map(it => {
     const t = Date.parse(clean(tag(it, 'pubDate') || tag(it, 'dc:date')));
-    return { src, title: clean(tag(it, 'title')), desc: clean(tag(it, 'description')).slice(0, 300), url: clean(tag(it, 'link')), t };
+    return { src, title: clean(tag(it, 'title')), desc: clean(tag(it, 'description')).slice(0, 700), url: clean(tag(it, 'link')), t };
   }).filter(x => x.title && /^https?:\/\//.test(x.url) && x.t && now - x.t < HOURS * 3600e3 && x.t - now < 3600e3);
 }
 
@@ -60,8 +60,9 @@ function prompt(list) {
 Alege cele mai importante 8 (ordonate) pentru cineva care merge la sala si vrea sa traiasca sanatos (antrenament, fitness, nutritie,
 somn, recuperare, sanatate generala cu impact practic). Evita politica sanitara, cazuri individuale, boli rare si dubluri.
 Ordoneaza-le de la cea mai importanta. Prefera surse diferite (sursa e intre paranteze drepte). Pentru fiecare: i = numarul stirii din lista, b = fraza principala (titlu clar, scurt),
-p = o singura fraza scurta (maxim 25 de cuvinte) cu ce inseamna practic. Scrie b si p in romana FARA diacritice, in engleza si in franceza.
-Nu inventa nimic in afara de ce reiese din titlu si descriere.
+p = rezumatul stirii in 2-3 fraze (35-50 de cuvinte), din care cititorul intelege complet ideea fara sa deschida
+articolul: ce s-a descoperit sau ce s-a spus, la cine / pe ce studiu, cifrele importante si ce inseamna practic. Scrie b si p in romana FARA diacritice, in engleza si in franceza.
+Nu inventa nimic in afara de ce reiese din titlu si descriere. Scrie corect gramatical, fara greseli de tipar.
 Raspunde DOAR cu JSON: {"items":[{"i":0,"b":{"ro":"","en":"","fr":""},"p":{"ro":"","en":"","fr":""}}]}
 
 ` + list.map((x, i) => i + '. [' + x.src + '] ' + x.title + (x.desc ? ' — ' + x.desc : '')).join('\n');
