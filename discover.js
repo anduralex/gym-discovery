@@ -4,7 +4,7 @@
 //  1. ia titlurile din ultimele 72 de ore din fluxurile RSS ale unor surse de incredere (FEEDS)
 //  2. Gemini (gratuit, fara cautare) alege cele mai importante 5 si le rezuma in RO/EN/FR
 //  3. linkul si sursa vin din RSS, nu de la AI -> mereu articole reale
-// Secret GitHub (in gym-discovery): GEMINI_API_KEY. Sursa de adevar: acest fisier (copiat in gym-discovery).
+// Secret GitHub (in gym-discovery): GEMINI_API_KEY (exact acest nume). Sursa de adevar: acest fisier (copiat in gym-discovery).
 // Local: GEMINI_API_KEY=... node discover.js   (scrie discover.json in folderul curent)
 'use strict';
 const fs = require('fs'), https = require('https');
