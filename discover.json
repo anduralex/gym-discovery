@@ -1,77 +1,77 @@
 {
  "v": 1,
  "date": "2026-12-23",
- "at": "2026-12-23T09:22:07.193Z",
+ "at": "2026-12-23T09:31:01.538Z",
  "items": [
   {
    "b": {
-    "ro": "Cum sa eviti accidentarile la sala daca ai peste 40 de ani",
-    "en": "How to Avoid Exercise Injuries if You’re Over 40",
-    "fr": "Comment eviter les blessures a l'entrainement apres 40 ans"
+    "ro": "Construieste un obicei defortta pentru picioare in 3 saptamani",
+    "en": "Build a lower-body strength habit in 3 weeks",
+    "fr": "Construisez une habitude de force pour le bas du corps en 3 semaines"
    },
    "p": {
-    "ro": "Adesea suprainestimam capacitatile corpului. Invata sa fii inteligent atunci cand asteptarile tale depasesc abilitatile fizice actuale.",
-    "en": "We often overestimate what our bodies can handle. Learn to be smart as your expectations outpace your ability.",
-    "fr": "Nous surestimons souvent notre corps. Apprenez a etre prudent lorsque vos attentes depassent vos capacites actuelles."
+    "ro": "Fa exercitii defortta timp de 10 minute pe zi pentru a-ti dezvolta rutina si a-ti intari corpul.",
+    "en": "Do 10 minutes of strength work daily to build your routine and strengthen your body.",
+    "fr": "Faites 10 minutes de renforcement par jour pour developper votre routine et renforcer votre corps."
+   },
+   "src": "Runner's World",
+   "url": "https://www.runnersworld.com/training/a74725391/10-minute-strength-challenge/"
+  },
+  {
+   "b": {
+    "ro": "Importanta alergarii in Zona 2 pentru fitness",
+    "en": "The importance of Zone 2 running for fitness",
+    "fr": "L'importance de la course en Zone 2 pour le fitness"
+   },
+   "p": {
+    "ro": "Echilibreaza kilometrii usori cu viteza atunci cand alergi pentru sanatate si conditie fizica, nu doar pentru competitie.",
+    "en": "Balance easy miles with speed when running for health and fitness rather than just competition.",
+    "fr": "Equilibrez les kilometres faciles et la vitesse lorsque vous courez pour la sante et la forme."
+   },
+   "src": "Runner's World",
+   "url": "https://www.runnersworld.com/training/a74775532/zone-2-training-benefits-offseason/"
+  },
+  {
+   "b": {
+    "ro": "Cum sa eviti accidentarile la antrenament daca ai peste 40 de ani",
+    "en": "How to avoid workout injuries if you are over 40",
+    "fr": "Comment eviter les blessures d'entrainement si vous avez plus de 40 ans"
+   },
+   "p": {
+    "ro": "Fii inteligent si adapteaza-ti efortul cand asteptarile tale depasesc capacitatea fizica actuala a corpului.",
+    "en": "Be smart and adapt your effort when your expectations outpace your body's current physical ability.",
+    "fr": "Soyez intelligent et adaptez votre effort lorsque vos attentes depassent vos capacites physiques."
    },
    "src": "NYT Well",
    "url": "https://www.nytimes.com/2026/12/19/well/move/sports-injuries-aging-advice.html"
   },
   {
    "b": {
-    "ro": "Pierderea masei musculare pe masura ce imbatranesti poate semnala un risc crescut de dementa",
-    "en": "Losing muscle as you age could signal a higher risk of dementia",
-    "fr": "La perte musculaire liee a l'age pourrait signaler un risque de demence"
+    "ro": "Pierderea masei musculare pe masura ce imbatranesti",
+    "en": "Muscle loss as you age",
+    "fr": "La perte musculaire en vieillissant"
    },
    "p": {
-    "ro": "Cercetatorii au legat pierderea musculara de varsta de un risc mai mare de dementa, subliniind importanta mentinerii fortei.",
-    "en": "Researchers linked age-related muscle loss to a higher risk of dementia, highlighting the importance of maintaining strength.",
-    "fr": "Les chercheurs ont lie la perte musculaire liee a l'age a un risque accru de demence, soulignant l'importance de la force."
+    "ro": "Scaderea masei musculare corelata cu varsta poate semnala un risc crescut de declin cognitiv si probleme de sanatate.",
+    "en": "Age-related muscle loss can signal an increased risk of cognitive decline and health issues.",
+    "fr": "La perte musculaire liee a l'age peut signaler un risque accru de declin cognitif."
    },
    "src": "ScienceDaily",
    "url": "https://www.sciencedaily.com/releases/2026/12/261215075926.htm"
   },
   {
    "b": {
-    "ro": "Obiceiuri comune de somn iti pot imbatrani creierul",
-    "en": "Common sleep habits may be quietly aging your brain",
-    "fr": "Des habitudes de sommeil courantes pourraient vieillir votre cerveau"
+    "ro": "Obiceiuri de somn care afecteaza creierul",
+    "en": "Sleep habits that affect the brain",
+    "fr": "Habitudes de sommeil affectant le cerveau"
    },
    "p": {
-    "ro": "Prea putin somn, somnul de zi frecvent si problemele de somn sunt semnale de alarma pentru sanatatea pe termen lung a creierului.",
-    "en": "Too little sleep, frequent daytime napping, and sleep struggles are warning signs for long-term brain health.",
-    "fr": "Trop peu de sommeil, les siestes diurnes frequentes et les troubles du sommeil avertissent la sante cerebrale."
+    "ro": "Somnul insuficient, somnurile frecvente ziua si problemele de somn pot fi semnale de alarma pentru sanatatea cerebrala.",
+    "en": "Too little sleep, frequent daytime naps, and sleep struggles can be warning signs for brain health.",
+    "fr": "Trop peu de sommeil et des difficultes a dormir peuvent etre des signaux d'alarme pour la sante."
    },
    "src": "ScienceDaily",
    "url": "https://www.sciencedaily.com/releases/2026/12/261220024145.htm"
-  },
-  {
-   "b": {
-    "ro": "Doua molecule naturale ar putea rivaliza cu medicamentele pentru slabit",
-    "en": "Two natural molecules could rival weight loss drugs",
-    "fr": "Deux molecules naturelles pourraient rivaliser avec les medicaments amaigrissants"
-   },
-   "p": {
-    "ro": "Peptidele naturale descoperite pot suprima apetitul si favoriza scaderea in greutate prin cai diferite si fara greata.",
-    "en": "Discovered natural peptides can suppress appetite and promote weight loss through different pathways without nausea.",
-    "fr": "Des peptides naturels suppriment l'appetit et favorisent la perte de poids sans provoquer de nausees."
-   },
-   "src": "ScienceDaily",
-   "url": "https://www.sciencedaily.com/releases/2026/12/261219011213.htm"
-  },
-  {
-   "b": {
-    "ro": "Fructe de mare surprinzatoare ar putea inversa semnele imbatranirii",
-    "en": "Surprising seafood may reverse signs of aging",
-    "fr": "Des fruits de mer surprenants pourraient inverser les signes du vieillissement"
-   },
-   "p": {
-    "ro": "Compusii naturali gasiti in anumite vietuitoare marine au imbunatatit memoria si au redus inflamatia cerebrala la animale.",
-    "en": "Natural compounds found in sea creatures improved memory and reduced brain inflammation in aged subjects.",
-    "fr": "Des composes naturels trouves dans des organismes marins ont ameliore la memoire et reduit l'inflammation."
-   },
-   "src": "ScienceDaily",
-   "url": "https://www.sciencedaily.com/releases/2026/12/261221061308.htm"
   }
  ]
 }
