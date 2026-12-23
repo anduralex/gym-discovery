@@ -1,0 +1,27 @@
+# Sala · Discover: in fiecare zi, inainte de ora 5 (ora Romaniei), cele mai importante 5 stiri de fitness/sanatate
+# (RSS din surse de incredere + rezumat Gemini) -> discover.json in acest repo public.
+name: discover
+on:
+  schedule:
+    - cron: '0 2 * * *'   # 02:00 UTC = 04:00 iarna / 05:00 vara (ora Romaniei)
+  workflow_dispatch: {}    # pornire manuala din pagina Actions
+permissions:
+  contents: write
+jobs:
+  stiri:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - run: node discover.js
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+      - run: |
+          git config user.name "sala-discover"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add discover.json
+          git commit -m "stirile zilei $(date -u +%F)" || echo "nimic nou"
+          git push

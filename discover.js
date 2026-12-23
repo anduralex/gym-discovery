@@ -23,7 +23,7 @@ const FEEDS = [
 
 function req(url, opt, body, hops) {
   return new Promise((res, rej) => {
-    const r = https.request(url, Object.assign({ timeout: 60000, headers: { 'user-agent': 'Mozilla/5.0 (sala-discover)' } }, opt || {}), x => {
+    const r = https.request(url, Object.assign({ timeout: 60000, maxHeaderSize: 131072, headers: { 'user-agent': 'Mozilla/5.0 (sala-discover)' } }, opt || {}), x => {
       if (x.statusCode >= 300 && x.statusCode < 400 && x.headers.location && (hops || 0) < 3) { x.resume(); return res(req(new URL(x.headers.location, url).href, opt, body, (hops || 0) + 1)); }
       let d = ''; x.setEncoding('utf8'); x.on('data', c => d += c); x.on('end', () => res({ status: x.statusCode, text: d }));
     });
@@ -56,7 +56,7 @@ function prompt(list) {
 Alege cele mai importante 5 pentru cineva care merge la sala si vrea sa traiasca sanatos (antrenament, fitness, nutritie,
 somn, recuperare, sanatate generala cu impact practic). Evita politica sanitara, cazuri individuale, boli rare si dubluri.
 Ordoneaza-le de la cea mai importanta. Pentru fiecare: i = numarul stirii din lista, b = fraza principala (titlu clar, scurt),
-p = 1-2 fraze cu ce inseamna practic. Scrie b si p in romana FARA diacritice, in engleza si in franceza.
+p = o singura fraza scurta (maxim 25 de cuvinte) cu ce inseamna practic. Scrie b si p in romana FARA diacritice, in engleza si in franceza.
 Nu inventa nimic in afara de ce reiese din titlu si descriere.
 Raspunde DOAR cu JSON: {"items":[{"i":0,"b":{"ro":"","en":"","fr":""},"p":{"ro":"","en":"","fr":""}}]}
 
