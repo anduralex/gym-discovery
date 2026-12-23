@@ -61,12 +61,15 @@ Alege cele mai importante 8 (ordonate) pentru cineva care merge la sala si vrea 
 somn, recuperare, sanatate generala cu impact practic). Evita politica sanitara, cazuri individuale, boli rare si dubluri.
 Ordoneaza-le de la cea mai importanta. Prefera surse diferite (sursa e intre paranteze drepte). Pentru fiecare: i = numarul stirii din lista, b = fraza principala (titlu clar, scurt),
 p = rezumatul stirii in 2-3 fraze (35-50 de cuvinte), din care cititorul intelege complet ideea fara sa deschida
-articolul: ce s-a descoperit sau ce s-a spus, la cine / pe ce studiu, cifrele importante si ce inseamna practic. Scrie b si p in romana FARA diacritice, in engleza si in franceza.
+articolul: ce s-a descoperit sau ce s-a spus, la cine / pe ce studiu, cifrele importante si ce inseamna practic. Scrie b si p in romana corecta, CU diacritice (ă, â, î, ș, ț), in engleza si in franceza.
 Nu inventa nimic in afara de ce reiese din titlu si descriere. Scrie corect gramatical, fara greseli de tipar. Adreseaza-te cititorului cu "tu" (nu cu "dumneavoastra").
 Raspunde DOAR cu JSON: {"items":[{"i":0,"b":{"ro":"","en":"","fr":""},"p":{"ro":"","en":"","fr":""}}]}
 
 ` + list.map((x, i) => i + '. [' + x.src + '] ' + x.title + (x.desc ? ' — ' + x.desc : '')).join('\n');
 }
+
+// romana in aplicatie e fara diacritice: AI-ul scrie corect cu diacritice, le scoatem aici
+const noDia = s => s.normalize('NFD').replace(/[\u0300-\u036f]/g, '');
 
 // ziua curenta dupa ora Romaniei (YYYY-MM-DD)
 function roDate(now) {
@@ -84,7 +87,7 @@ function build(resp, list, now) {
   if (!m) throw new Error('raspuns fara JSON');
   let j; try { j = JSON.parse(m[0]); } catch (e) { throw new Error('JSON invalid: ' + e.message + ' · ' + m[0].slice(0, 160).replace(/\s+/g, ' ')); }
   const seen = {}, per = {};
-  const L = o => { o = o || {}; const ro = String(o.ro || '').trim(); return { ro, en: String(o.en || ro).trim(), fr: String(o.fr || ro).trim() }; };
+  const L = o => { o = o || {}; const ro = noDia(String(o.ro || '').trim()); return { ro, en: String(o.en || ro).trim(), fr: String(o.fr || ro).trim() }; };
   const out = (j.items || []).filter(x => x && list[x.i] && !seen[x.i] && (seen[x.i] = 1))
     .map(x => ({ b: L(x.b), p: L(x.p), src: list[x.i].src, url: list[x.i].url }))
     .filter(x => x.b.ro && (per[x.src] = (per[x.src] || 0) + 1) <= PER_SRC).slice(0, 5);
@@ -116,4 +119,4 @@ async function main() {
   out.items.forEach((x, i) => console.log(i + 1, x.b.ro, '|', x.src));
 }
 if (require.main === module) main().catch(e => { console.error(e.message); process.exit(1); });
-module.exports = { build, parseRss, prompt, clean, roDate, FEEDS };
+module.exports = { build, parseRss, prompt, clean, roDate, noDia, FEEDS };
