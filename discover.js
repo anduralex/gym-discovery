@@ -5,7 +5,7 @@
 //  2. Gemini (gratuit, fara cautare) alege cele mai importante 5 si le rezuma in RO/EN/FR
 //  3. linkul si sursa vin din RSS, nu de la AI -> mereu articole reale
 // Secret GitHub (in gym-discovery): GEMINI_API_KEY. Sursa de adevar: acest fisier (copiat in gym-discovery).
-// Local: GEMINI_API_KEY=... node tools/discover.js   (scrie discover.json in folderul curent)
+// Local: GEMINI_API_KEY=... node discover.js   (scrie discover.json in folderul curent)
 'use strict';
 const fs = require('fs'), https = require('https');
 const MODEL = process.env.GEMINI_MODEL || 'gemini-3.5-flash-lite';
