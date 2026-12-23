@@ -10,6 +10,7 @@
 const fs = require('fs'), https = require('https');
 const MODEL = process.env.GEMINI_MODEL || 'gemini-3.5-flash-lite';
 const HOURS = 72;
+const PER_SRC = 2;   // maxim 2 stiri de la aceeasi sursa (diversitate)
 const FEEDS = [
   ['ScienceDaily', 'https://www.sciencedaily.com/rss/health_medicine/fitness.xml'],
   ['ScienceDaily', 'https://www.sciencedaily.com/rss/health_medicine/nutrition.xml'],
@@ -18,7 +19,10 @@ const FEEDS = [
   ['NYT Well', 'https://rss.nytimes.com/services/xml/rss/nyt/Well.xml'],
   ['Medical Xpress', 'https://medicalxpress.com/rss-feed/sports-medicine-news/'],
   ['Nature', 'https://www.nature.com/subjects/nutrition.rss'],
-  ['OMS', 'https://www.who.int/rss-feeds/news-english.xml']
+  ['OMS', 'https://www.who.int/rss-feeds/news-english.xml'],
+  ['NPR Health', 'https://feeds.npr.org/1128/rss.xml'],
+  ['Science News', 'https://www.sciencenews.org/feed'],
+  ['Runner\'s World', 'https://www.runnersworld.com/rss/all.xml/']
 ];
 
 function req(url, opt, body, hops) {
@@ -53,9 +57,9 @@ const SCHEMA = { type: 'OBJECT', properties: { items: { type: 'ARRAY', items: { 
 
 function prompt(list) {
   return `Esti editorul unei aplicatii de sala. Mai jos sunt titlurile din ultimele zile din surse de incredere.
-Alege cele mai importante 5 pentru cineva care merge la sala si vrea sa traiasca sanatos (antrenament, fitness, nutritie,
+Alege cele mai importante 8 (ordonate) pentru cineva care merge la sala si vrea sa traiasca sanatos (antrenament, fitness, nutritie,
 somn, recuperare, sanatate generala cu impact practic). Evita politica sanitara, cazuri individuale, boli rare si dubluri.
-Ordoneaza-le de la cea mai importanta. Pentru fiecare: i = numarul stirii din lista, b = fraza principala (titlu clar, scurt),
+Ordoneaza-le de la cea mai importanta. Prefera surse diferite (sursa e intre paranteze drepte). Pentru fiecare: i = numarul stirii din lista, b = fraza principala (titlu clar, scurt),
 p = o singura fraza scurta (maxim 25 de cuvinte) cu ce inseamna practic. Scrie b si p in romana FARA diacritice, in engleza si in franceza.
 Nu inventa nimic in afara de ce reiese din titlu si descriere.
 Raspunde DOAR cu JSON: {"items":[{"i":0,"b":{"ro":"","en":"","fr":""},"p":{"ro":"","en":"","fr":""}}]}
@@ -78,11 +82,11 @@ function build(resp, list, now) {
   const m = text.match(/\{[\s\S]*\}/);
   if (!m) throw new Error('raspuns fara JSON');
   let j; try { j = JSON.parse(m[0]); } catch (e) { throw new Error('JSON invalid: ' + e.message + ' · ' + m[0].slice(0, 160).replace(/\s+/g, ' ')); }
-  const seen = {};
+  const seen = {}, per = {};
   const L = o => { o = o || {}; const ro = String(o.ro || '').trim(); return { ro, en: String(o.en || ro).trim(), fr: String(o.fr || ro).trim() }; };
   const out = (j.items || []).filter(x => x && list[x.i] && !seen[x.i] && (seen[x.i] = 1))
     .map(x => ({ b: L(x.b), p: L(x.p), src: list[x.i].src, url: list[x.i].url }))
-    .filter(x => x.b.ro).slice(0, 5);
+    .filter(x => x.b.ro && (per[x.src] = (per[x.src] || 0) + 1) <= PER_SRC).slice(0, 5);
   if (out.length < 3) throw new Error('prea putine stiri valide: ' + out.length);
   return { v: 1, date: roDate(now), at: now.toISOString(), items: out };
 }
