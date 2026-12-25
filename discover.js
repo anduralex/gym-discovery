@@ -13,6 +13,7 @@ const MODEL = process.env.GEMINI_MODEL || 'gemini-3.5-flash-lite';
 const HOURS = 72;
 const PER_SRC = 2;   // maxim 2 stiri de la aceeasi sursa (diversitate)
 const HIST_DAYS = 14; // o stire publicata nu mai apare 14 zile
+const RETRY = [15, 30, 60, 120]; // secunde intre incercari, daca AI-ul e ocupat
 const FEEDS = [
   ['ScienceDaily', 'https://www.sciencedaily.com/rss/health_medicine/fitness.xml'],
   ['ScienceDaily', 'https://www.sciencedaily.com/rss/health_medicine/nutrition.xml'],
@@ -145,7 +146,9 @@ async function main() {
   console.log('istoric:', hist.length, 'stiri; titluri noi:', list.length, 'din', n0);
   if (list.length < 5) throw new Error('prea putine titluri: ' + list.length);
   let out, err;
-  for (let t = 0; t < 3 && !out; t++) {
+  // Gemini gratuit raspunde uneori 503 (prea aglomerat): reincercam cu pauze tot mai lungi (in total ~4 min)
+  for (let t = 0; t < RETRY.length + 1 && !out; t++) {
+    if (t) { console.log('astept', RETRY[t - 1], 's'); await new Promise(r => setTimeout(r, RETRY[t - 1] * 1000)); }
     try {
       const r = await req(`https://generativelanguage.googleapis.com/v1beta/models/${MODEL}:generateContent`,
         { method: 'POST', headers: { 'content-type': 'application/json', 'x-goog-api-key': key } },
@@ -160,4 +163,4 @@ async function main() {
   out.items.forEach((x, i) => console.log(i + 1, x.b.ro, '|', x.src));
 }
 if (require.main === module) main().catch(e => { console.error(e.message); process.exit(1); });
-module.exports = { build, parseRss, prompt, clean, roDate, noDia, FEEDS, similar, fresh, loadHist, addHist, HIST_DAYS };
+module.exports = { RETRY, build, parseRss, prompt, clean, roDate, noDia, FEEDS, similar, fresh, loadHist, addHist, HIST_DAYS };
