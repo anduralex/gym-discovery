@@ -1,77 +1,77 @@
 {
  "v": 1,
- "date": "2026-12-25",
- "at": "2026-12-25T10:35:24.950Z",
+ "date": "2026-12-26",
+ "at": "2026-12-26T08:07:04.155Z",
  "items": [
   {
    "b": {
-    "ro": "Consumul redus de zahar in copilarie protejeaza sanatatea mintala",
-    "en": "Lower sugar intake in early life protects mental health",
-    "fr": "Une plus faible consommation de sucre protège la santé mentale"
+    "ro": "Exercitiile regulate reduc aritmia cardiaca",
+    "en": "Regular exercise reduces heart arrhythmias",
+    "fr": "L'exercice régulier réduit l'arythmie cardiaque"
    },
    "p": {
-    "ro": "Un studiu istoric privind rationalizarea zaharului din Marea Britanie arata ca limitarea acestuia in primii 1,000 de ani de viata reduce riscul de anxietate si depresie. Practic, un start fara mult zahar adus organismului ofera protectie pe termen lung pentru creierul tau.",
-    "en": "A historical study on British sugar rationing shows that limiting sugar in the first 1,000 days of life reduces anxiety and depression risk. Practically, a low-sugar start provides long-term protection for your brain.",
-    "fr": "Une étude historique sur le rationnement du sucre montre que le limiter pendant les 1 000 premiers jours de vie réduit les risques d'anxiété et de dépression. Concrètement, un départ pauvre en sucre offre une protection à long terme pour ton cerveau."
+    "ro": "Un studiu publicat in The BMJ arata ca un program de exercitii fizice de un an reduce cu 45% timpul petrecut in fibrilatie atriala. Pacientii au obtinut o forma fizica mai buna, mai putine internari si mai putine proceduri medicale invazive.",
+    "en": "A study published in The BMJ shows that a one-year exercise program reduces time spent in atrial fibrillation by 45%. Patients gained better fitness, fewer hospital admissions, and fewer invasive medical procedures.",
+    "fr": "Une étude publiée dans The BMJ montre qu'un programme d'exercices d'un an réduit de 45 % le temps passé en fibrillation auriculaire. Les patients ont gagné une meilleure condition physique, moins d'hospitalisations et moins d'interventions."
    },
    "src": "ScienceDaily",
-   "url": "https://www.sciencedaily.com/releases/2026/12/261218221256.htm"
+   "url": "https://www.sciencedaily.com/releases/2026/12/261219011215.htm"
   },
   {
    "b": {
-    "ro": "Un compus din fructe de mare poate reduce semnele imbatranirii",
-    "en": "A seafood compound may reduce signs of aging",
-    "fr": "Un composé marin pourrait réduire les signes du vieillissement"
+    "ro": "Cum sa alergi seara fara sa-ti afectezi somnul",
+    "en": "How to run in the evening without wrecking your sleep",
+    "fr": "Comment courir le soir sans nuire à votre sommeil"
    },
    "p": {
-    "ro": "Cercetatorii de la Stanford au descoperit ca plasmalogenele din anumite organisme marine imbunatatesc memoria, reduc inflamatia cerebrala si stimuleaza regenerarea la soarecii in varsta. Practic, aceste descoperiri sugereaza noi modalitati practice prin care nutritia avansata poate combate declinul cognitiv asociat varstei.",
-    "en": "Stanford researchers found that plasmalogens from certain marine organisms improve memory, reduce brain inflammation, and stimulate regeneration in aged mice. Practically, these findings suggest new ways advanced nutrition can combat age-related cognitive decline.",
-    "fr": "Des chercheurs de Stanford ont découvert que des plasmalogènes marins améliorent la mémoire, réduisent l'inflammation cérébrale et stimulent la régénération chez des souris âgées. Concrètement, cela suggère de nouvelles pistes nutritionnelles contre le déclin cognitif lié à l'âge."
+    "ro": "Un specialist in fiziologia efortului explica cum poti face antrenamente de alergare seara tarziu. Lasa suficient timp intre finalul alergarii si culcare, relaxeaza-te corespunzator si refa-ti rezervele de energie pentru a te odihni profund si a te recupera eficient.",
+    "en": "An exercise physiologist explains how you can run late in the evening. Leave enough time between your run and bedtime, wind down properly, and refuel so you can rest deeply and recover efficiently.",
+    "fr": "Un spécialiste en physiologie de l'exercice explique comment courir tard le soir. Laissez assez de temps entre la course et le coucher, détendez-vous bien et refaites le plein d'énergie pour bien récupérer."
+   },
+   "src": "Runner's World",
+   "url": "https://www.runnersworld.com/training/a74746978/late-evening-runs/"
+  },
+  {
+   "b": {
+    "ro": "Mituri despre alergare la care poti renunta",
+    "en": "Running myths you can stop following",
+    "fr": "Mythes de la course à pied que vous pouvez abandonner"
+   },
+   "p": {
+    "ro": "Numeroase reguli stricte si concepte vechi legate de alergare nu isi mai au rostul si iti pot incetini progresul. Renuntarea la aceste mituri te ajuta sa te antrenezi mai inteligent, sa te bucuri de miscare si sa eviti frustrarile inutile.",
+    "en": "Many strict rules and old running concepts are unnecessary and can slow down your progress. Letting go of these myths helps you train smarter, enjoy movement, and avoid unnecessary frustrations.",
+    "fr": "De nombreuses règles strictes et anciens concepts de course sont inutiles et peuvent ralentir vos progrès. Abandonner ces mythes vous aide à vous entraîner plus intelligemment et à éviter les frustrations."
+   },
+   "src": "Runner's World",
+   "url": "https://www.runnersworld.com/training/a74790270/amazing-runners-world-show-episode-146/"
+  },
+  {
+   "b": {
+    "ro": "O grasime alimentara poate declansa mancarimi cronice",
+    "en": "A dietary fat may trigger chronic itching",
+    "fr": "Une graisses alimentaire peut déclencher des démangeaisons"
+   },
+   "p": {
+    "ro": "Cercetatorii au descoperit ca un produs de descompunere al unei grasimi comune activeaza un receptor pe nervii senzitivi, generand mancarimi in afectiuni precum eczema. Blocarea acestei cai a redus semnificativ simptomele in teste.",
+    "en": "Researchers discovered that a breakdown product of a common fat activates a receptor on sensory nerves, causing itching in conditions like eczema. Blocking this pathway significantly reduced symptoms in tests.",
+    "fr": "Des chercheurs ont découvert qu'un sous-produit d'une graisse courante active un récepteur sur les nerfs sensoriels, provoquant des démangeaisons. Le blocage de cette voie a réduit les symptômes."
    },
    "src": "ScienceDaily",
-   "url": "https://www.sciencedaily.com/releases/2026/12/261221061308.htm"
+   "url": "https://www.sciencedaily.com/releases/2026/12/261214215235.htm"
   },
   {
    "b": {
-    "ro": "Cum sa iti adaptezi ritmul de alergare in sezonul rece",
-    "en": "How to adjust your running pace in cold weather",
-    "fr": "Comment ajuster ton rythme de course par temps froid"
+    "ro": "Progrese importante in cercetarea cancerului pancreatic",
+    "en": "Major progress in pancreatic cancer research",
+    "fr": "Progrès majeurs dans la recherche sur le cancer du pancréas"
    },
    "p": {
-    "ro": "Temperaturile scazute iti pot afecta performanta daca alergi exact ca vara. Articolul explica cum sa iti ajustezi ritmul de antrenament pe frig fara a-ti compromite castigurile de fitness. Practic, inveti sa fii flexibil cu timpii tai pentru a progresa in siguranta in timpul iernii.",
-    "en": "Low temperatures can affect performance if you run just like in summer. The article explains how to adjust training paces in the cold without compromising fitness gains. Practically, you learn to be flexible with your times to progress safely through winter.",
-    "fr": "Les basses températures affectent tes performances si tu cours comme en été. L'article explique comment ajuster ton rythme dans le froid sans compromettre tes gains de forme. Concrètement, tu apprends à adapter tes temps pour progresser en toute sécurité cet hiver."
+    "ro": "Aprobarea unui nou medicament si progresele notabile in dezvoltarea vaccinurilor au marcat avansuri majore in oncologie. Aceste descoperiri aduc speranta in lupta impotriva uneia dintre cele mai dificile forme de cancer.",
+    "en": "The approval of a new drug and notable progress in vaccine development marked major advances in oncology. These discoveries bring hope in the fight against one of the most difficult forms of cancer.",
+    "fr": "L'approbation d'un nouveau médicament et les progrès notables dans les vaccins ont marqué des avancées majeures en oncologie. Ces découvertes apportent de l'espoir dans la lutte contre ce cancer."
    },
-   "src": "Runner's World",
-   "url": "https://www.runnersworld.com/training/a74747031/winter-running-pace-adjustments/"
-  },
-  {
-   "b": {
-    "ro": "Este alergarea in Zona 2 importanta fara un obiectiv de cursa?",
-    "en": "Is Zone 2 running important without a race goal?",
-    "fr": "La course en Zone 2 est-elle utile sans objectif de course ?"
-   },
-   "p": {
-    "ro": "Atunci cand alergi pentru fitness general si nu pentru o linie de sosire, echilibrul dintre milele usoare si viteza conteaza enorm. Practic, mentinerea alergarii aerobe in Zona 2 iti construieste baza de anduranta si sanatate metabolica fara riscul epuizarii sau al accidentarilor.",
-    "en": "When running for general fitness rather than a finish line, balancing easy miles and speed matters enormously. Practically, maintaining aerobic Zone 2 running builds endurance and metabolic health without the risk of burnout or injury.",
-    "fr": "Quand tu cours pour ta forme générale et non pour une ligne d'arrivée, l'équilibre entre kilomètres faciles et vitesse compte énormément. Concrètement, maintenir l'endurance fondamentale en Zone 2 renforce ta santé métabolique sans risque d'épuisement."
-   },
-   "src": "Runner's World",
-   "url": "https://www.runnersworld.com/training/a74775532/zone-2-training-benefits-offseason/"
-  },
-  {
-   "b": {
-    "ro": "Care sunt beneficiile pentru sanatate ale alulozei?",
-    "en": "What are the health benefits of allulose?",
-    "fr": "Quels sont les bienfaits de l'allulose pour la santé ?"
-   },
-   "p": {
-    "ro": "Indulcitorul cu continut scazut de calorii se afla in centrul mai multor procese recente si discutii despre efectele sale. Practic, articolul analizeaza ce spun studiile reale despre beneficiile acestui substituent al zaharului pentru dieta ta zilnica si controlul greutatii.",
-    "en": "The low-calorie sweetener is at the center of several recent lawsuits and discussions about its effects. Practically, the article examines what real studies say about the benefits of this sugar substitute for your daily diet and weight control.",
-    "fr": "Cet édulcorant hypocalorique est au centre de plusieurs récents litiges et débats sur ses effets. Concrètement, l'article analyse ce que disent les vraies études sur les bienfaits de ce substitut de sucre pour ton alimentation quotidienne."
-   },
-   "src": "NYT Well",
-   "url": "https://www.nytimes.com/2026/12/23/well/eat/health-benefits-allulose.html"
+   "src": "Science News",
+   "url": "https://www.sciencenews.org/article/pancreatic-cancer-research-vaccine-daraxonrasib"
   }
  ]
 }
