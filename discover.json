@@ -1,77 +1,77 @@
 {
  "v": 1,
- "date": "2026-12-31",
- "at": "2026-12-31T08:55:33.870Z",
+ "date": "2027-01-01",
+ "at": "2027-01-01T09:15:45.440Z",
  "items": [
   {
    "b": {
-    "ro": "Antrenamentul intens imbunatateste starea de spirit",
-    "en": "High-intensity exercise improves mood",
-    "fr": "L'exercice à haute intensité améliore l'humeur"
+    "ro": "Muzica pe care o asculti iti poate imbunatati antrenamentul",
+    "en": "Music you listen to can improve your workout",
+    "fr": "La musique que vous écoutez peut améliorer votre entraînement"
    },
    "p": {
-    "ro": "Un studiu arata ca antrenamentele fizice de mare intensitate au efecte benefice asupra dispozitiei, reducand anxietatea, furia si simptomele de depresie. Tu poti folosi aceste sedinte pentru a-ti imbunatati sanatatea mintala prin miscare regulata.",
-    "en": "A study shows that high-intensity workouts have beneficial effects on mood, reducing anxiety, anger, and symptoms of depression. You can use these sessions to improve your mental health through regular movement.",
-    "fr": "Une étude montre que les entraînements de haute intensité ont des effets bénéfiques sur l'humeur, réduisant l'anxiété, la colère et les symptômes de dépression. Vous pouvez utiliser ces séances pour améliorer votre santé mentale."
+    "ro": "Cercetarile arata ca realizarea unei liste de redare personalizate pentru exercitii fizice te poate ajuta sa performezi mai bine. Un atlet a stabilit chiar recorduri mondiale folosind muzica motivanta. Foloseste ritmul preferat pentru a-ti creste energia si a obtine rezultate mai bune la sala.",
+    "en": "Research shows that building your own exercise playlist can help you perform better. One athlete even set world records using motivating music. Use your favorite rhythm to boost your energy and achieve better results at the gym.",
+    "fr": "La recherche montre que créer sa propre liste de lecture d'exercice peut vous aider à être plus performant. Un athlète a même établi des records du monde en utilisant de la musique motivante. Utilisez votre rythme préféré pour booster votre énergie et obtenir de meilleurs résultats."
    },
    "src": "Medical Xpress",
-   "url": "https://medicalxpress.com/news/2026-12-high-intensity-young-adults-mood.html"
+   "url": "https://medicalxpress.com/news/2026-12-playlist-advice.html"
   },
   {
    "b": {
-    "ro": "Alimentatia corecta poate imbunatati starea de spirit",
-    "en": "The food we eat can boost mood",
-    "fr": "L'alimentation peut stimuler notre humeur"
+    "ro": "Cum sa decizi daca esti pregatit pentru primul tau maraton",
+    "en": "How to decide if you are ready for your first marathon",
+    "fr": "Comment décider si vous êtes prêt pour votre premier marathon"
    },
    "p": {
-    "ro": "Exista o conexiune profunda intre intestin si creier, ceea ce inseamna ca anumite alimente iti pot influenta sanatatea mintala. Tu poti sustine o stare de spirit mai buna adoptand o dieta echilibrata si bogata in nutrienti esentiali.",
-    "en": "There is a deep connection between the gut and the brain, meaning certain foods can influence your mental health. You can support a better mood by adopting a balanced diet rich in essential nutrients.",
-    "fr": "Il existe un lien profond entre l'intestin et le cerveau, ce qui signifie que certains aliments peuvent influencer votre santé mentale. Vous pouvez favoriser une meilleure humeur grâce à une alimentation équilibrée."
+    "ro": "Daca vrei sa treci de la antrenamentele obisnuite la o cursa lunga, ia in considerare sase modalitati de a-ti construi increderea. Expertii recomanda sa iti evaluezi corect nivelul de pregatire fizica si mentala inainte de a te angaja intr-un astfel de obiectiv major.",
+    "en": "If you want to move from regular workouts to a long race, consider six ways to build your confidence. Experts recommend properly assessing your physical and mental readiness before committing to such a major goal.",
+    "fr": "Si vous souhaitez passer des entraînements réguliers à une course longue, envisagez six façons de renforcer votre confiance. Les experts recommandent d'évaluer correctement votre préparation physique et mentale avant de vous engager dans un tel objectif."
+   },
+   "src": "Runner's World",
+   "url": "https://www.runnersworld.com/training/a74806707/first-marathon-new-years-resolution/"
+  },
+  {
+   "b": {
+    "ro": "Noua lectii esentiale pe care alergatorii experimentati si le-ar fi dorit la inceput",
+    "en": "Nine essential lessons seasoned runners wish they knew at the start",
+    "fr": "Neuf leçons essentielles que les coureurs chevronnés auraient aimé connaître"
+   },
+   "p": {
+    "ro": "Evita gresirile comune de la inceputul antrenamentelor de alergare urmand sfaturile unor sportivi legendari. Aceste lectii practice te ajuta sa iti imbunatatesti tehnica, sa previi accidentarile si sa progresezi in siguranta pe termen lung.",
+    "en": "Avoid common running mistakes at the start of your training by following advice from legendary athletes. These practical lessons help you improve your technique, prevent injuries, and progress safely in the long run.",
+    "fr": "Évitez les erreurs courantes de course au début de votre entraînement en suivant les conseils d'athlètes légendaires. Ces leçons pratiques vous aident à améliorer votre technique, à prévenir les blessures et à progresser en toute sécurité."
+   },
+   "src": "Runner's World",
+   "url": "https://www.runnersworld.com/beginner/a74818193/running-advice-beginners/"
+  },
+  {
+   "b": {
+    "ro": "Obezitatea in randul adultilor a crescut in ultimul deceniu",
+    "en": "Adult obesity has risen over the past decade",
+    "fr": "L'obésité chez les adultes a augmenté au cours de la dernière décennie"
+   },
+   "p": {
+    "ro": "Un studiu recent arata ca peste jumatate dintre respondenti au fost clasificati ca supraponderali pe baza indicelui de masa corporala (IMC). Aceasta tendinta subliniaza importanta mentinerii unei alimentatii echilibrate si a activitatii fizice regulate pentru sanatatea ta pe termen lung.",
+    "en": "A recent survey shows that over half of respondents were classified as overweight based on their body mass index (BMI). This trend highlights the importance of maintaining a balanced diet and regular physical activity for your long-term health.",
+    "fr": "Une enquête récente montre qu'plus de la moitié des personnes interrogées étaient en surpoids selon leur indice de masse corporelle (IMC). Cette tendance souligne l'importance d'une alimentation équilibrée et d'une activité physique régulière pour votre santé."
    },
    "src": "BBC Health",
-   "url": "https://www.bbc.co.uk/news/articles/cwddd7l337pqo?at_medium=RSS&at_campaign=rss"
+   "url": "https://www.bbc.co.uk/news/articles/c6rrrzlpjgdqo?at_medium=RSS&at_campaign=rss"
   },
   {
    "b": {
-    "ro": "Sfaturi de fitness pentru mentinerea miscarii",
-    "en": "Fitness tips to keep you moving",
-    "fr": "Conseils de fitness pour rester actif"
+    "ro": "Ce poti lua pentru disconfortul stomacal dupa mesele copioase",
+    "en": "What you can take for stomach discomfort after heavy meals",
+    "fr": "Ce que vous pouvez prendre pour l'inconfort gastrique"
    },
    "p": {
-    "ro": "Un ghid util cu sfaturi practice te ajuta sa ramai activ indiferent de nivelul tau de experienta in sala. Tu poti folosi aceste recomandari pentru a-ti mentine rutina de antrenament si a progresa constant in siguranta.",
-    "en": "A useful guide with practical advice helps you stay active regardless of your fitness level. You can use these recommendations to maintain your workout routine and progress safely.",
-    "fr": "Un guide utile avec des conseils pratiques vous aide à rester actif quel que soit votre niveau. Vous pouvez utiliser ces recommandations pour maintenir votre routine d'entraînement et progresser en toute sécurité."
+    "ro": "Excesele alimentare pot duce la neplaceri gastrointestinale care iti afecteaza starea de bine si antrenamentele. O varietate de medicamente fara reteta te pot ajuta sa ameliorezi rapid disconfortul si sa revii la rutina ta normala.",
+    "en": "Overindulging in food can lead to gastrointestinal discomfort that affects your well-being and workouts. A variety of over-the-counter medications can help quickly relieve distress and get you back to your normal routine.",
+    "fr": "Les excès alimentaires peuvent entraîner des inconforts gastro-intestinaux qui affectent votre bien-être et vos entraînements. Une variété de médicaments en vente libre peut vous aider à soulager rapidement la détresse."
    },
    "src": "NYT Well",
-   "url": "https://www.nytimes.com/2026/12/30/well/move/fitness-advice-2026.html"
-  },
-  {
-   "b": {
-    "ro": "Ce sa mananci inainte de a consuma alcool",
-    "en": "What to eat before drinking alcohol",
-    "fr": "Quoi manger avant de boire de l'alcool"
-   },
-   "p": {
-    "ro": "Specialistii in recuperare explica importanta alegerilor alimentare inainte de un consum ridicat de alcool pentru a preveni mahmureala severa. Tu poti folosi aceste sfaturi pentru a proteja sanatatea stomacului si starea ta fizica de a doua zi.",
-    "en": "Recovery specialists explain the importance of food choices before heavy drinking to prevent severe hangovers. You can use these tips to protect your stomach health and physical condition the next day.",
-    "fr": "Les spécialistes expliquent l'importance des choix alimentaires avant de consommer de l'alcool pour éviter la gueule de bois. Vous pouvez utiliser ces conseils pour protéger votre estomac et votre forme physique."
-   },
-   "src": "BBC Health",
-   "url": "https://www.bbc.co.uk/news/articles/cq23jm3lde5vo?at_medium=RSS&at_campaign=rss"
-  },
-  {
-   "b": {
-    "ro": "Economia si abonamentele la sala",
-    "en": "The economic boom in gym memberships",
-    "fr": "Le boom économique des abonnements de gym"
-   },
-   "p": {
-    "ro": "Economistii analizeaza cresterea anuala a numarului de abonamente la sala la inceputul anului si impactul acestora asupra obiceiurilor de fitness. Tu poti folosi acest impuls pentru a incepe sau a mentine un stil de viata activ pe termen lung.",
-    "en": "Economists analyze the annual surge in gym memberships at the beginning of the year and its impact on fitness habits. You can use this momentum to start or maintain a long-term active lifestyle.",
-    "fr": "Les économistes analysent la hausse annuelle des abonnements de gym en début d'année et son impact sur les habitudes de fitness. Vous pouvez utiliser cet élan pour maintenir un mode de vie actif."
-   },
-   "src": "NPR Health",
-   "url": "https://www.npr.org/2026/12/29/nx-s1-6085436/health-economist-discusses-the-annual-influx-in-gym-memberships-in-the-new-year"
+   "url": "https://www.nytimes.com/2026/12/29/well/stomach-upset-holidays-meds-diarrhea-bloating.html"
   }
  ]
 }
