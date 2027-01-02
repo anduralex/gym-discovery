@@ -1,77 +1,77 @@
 {
  "v": 1,
- "date": "2027-01-01",
- "at": "2027-01-01T09:15:45.440Z",
+ "date": "2027-01-02",
+ "at": "2027-01-02T08:46:28.503Z",
  "items": [
   {
    "b": {
-    "ro": "Muzica pe care o asculti iti poate imbunatati antrenamentul",
-    "en": "Music you listen to can improve your workout",
-    "fr": "La musique que vous écoutez peut améliorer votre entraînement"
+    "ro": "O molecula naturala te poate ajuta sa slabesti fara sa pierzi bucuria mancarii",
+    "en": "A natural molecule could help you lose weight without losing the joy of eating",
+    "fr": "Une molécule naturelle pourrait vous aider à perdre du poids sans perdre le plaisir de manger"
    },
    "p": {
-    "ro": "Cercetarile arata ca realizarea unei liste de redare personalizate pentru exercitii fizice te poate ajuta sa performezi mai bine. Un atlet a stabilit chiar recorduri mondiale folosind muzica motivanta. Foloseste ritmul preferat pentru a-ti creste energia si a obtine rezultate mai bune la sala.",
-    "en": "Research shows that building your own exercise playlist can help you perform better. One athlete even set world records using motivating music. Use your favorite rhythm to boost your energy and achieve better results at the gym.",
-    "fr": "La recherche montre que créer sa propre liste de lecture d'exercice peut vous aider à être plus performant. Un athlète a même établi des records du monde en utilisant de la musique motivante. Utilisez votre rythme préféré pour booster votre énergie et obtenir de meilleurs résultats."
+    "ro": "Cercetatorii au descoperit un sistem natural care regleaza apetitul si ar putea oferi medicamente de slabit cu mai putine efecte secundare. Peptidele studiate au ajutat soarecii obezi sa piarda 10% din greutate in doua saptamani, fara ca mancarea sa para mai putin placuta.",
+    "en": "Researchers have uncovered a natural appetite-regulating system that could lead to weight-loss drugs with fewer side effects. Studied peptides helped obese mice lose 10% of their body weight in two weeks without making food appear less rewarding.",
+    "fr": "Des chercheurs ont découvert un système naturel de régulation de l'appétit qui pourrait mener à des médicaments amaigrissants ayant moins d'effets secondaires. Des peptides étudiés ont aidé des souris obèses à perdre 10 % de leur poids en deux semaines sans rendre la nourriture moins gratifiante."
    },
-   "src": "Medical Xpress",
-   "url": "https://medicalxpress.com/news/2026-12-playlist-advice.html"
+   "src": "ScienceDaily",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261218221253.htm"
   },
   {
    "b": {
-    "ro": "Cum sa decizi daca esti pregatit pentru primul tau maraton",
-    "en": "How to decide if you are ready for your first marathon",
-    "fr": "Comment décider si vous êtes prêt pour votre premier marathon"
+    "ro": "Sase exercitii de alergare care te ajuta sa depasesti accidentarile",
+    "en": "These 6 running exercises helped one runner overcome injury",
+    "fr": "Ces 6 exercices de course à pied ont aidé un coureur à surmonter une blessură"
    },
    "p": {
-    "ro": "Daca vrei sa treci de la antrenamentele obisnuite la o cursa lunga, ia in considerare sase modalitati de a-ti construi increderea. Expertii recomanda sa iti evaluezi corect nivelul de pregatire fizica si mentala inainte de a te angaja intr-un astfel de obiectiv major.",
-    "en": "If you want to move from regular workouts to a long race, consider six ways to build your confidence. Experts recommend properly assessing your physical and mental readiness before committing to such a major goal.",
-    "fr": "Si vous souhaitez passer des entraînements réguliers à une course longue, envisagez six façons de renforcer votre confiance. Les experts recommandent d'évaluer correctement votre préparation physique et mentale avant de vous engager dans un tel objectif."
+    "ro": "Aceste miscari simple dezvolta forta necesara la nivelul picioarelor si soldurilor pentru a alerga fara dureri. Poti introduce aceste exercitii in rutina ta saptamanala pentru a preveni accidentarile si pentru a-ti imbunatati considerabil performanta pe termen lung.",
+    "en": "These simple movements build the foot and hip strength you need to run pain-free. You can easily add these exercises to your weekly routine to prevent injuries and significantly improve your long-term performance.",
+    "fr": "Ces mouvements simples renforcent les pieds et les hanches pour courir sans douleur. Vous pouvez intégrer ces exercices à votre routine hebdomadaire pour prévenir les blessures et améliorer considérablement vos performances à long terme."
    },
    "src": "Runner's World",
-   "url": "https://www.runnersworld.com/training/a74806707/first-marathon-new-years-resolution/"
+   "url": "https://www.runnersworld.com/training/a74722227/running-strength-exercises-boston/"
   },
   {
    "b": {
-    "ro": "Noua lectii esentiale pe care alergatorii experimentati si le-ar fi dorit la inceput",
-    "en": "Nine essential lessons seasoned runners wish they knew at the start",
-    "fr": "Neuf leçons essentielles que les coureurs chevronnés auraient aimé connaître"
+    "ro": "Un compus din ceaiul verde ajuta la construirea masei musculare si la arderea grasimilor",
+    "en": "A natural compound in green tea may help build muscle and fight fat",
+    "fr": "Un composé naturel du thé vert pourrait aider à développer les muscles et à combattre la graisse"
    },
    "p": {
-    "ro": "Evita gresirile comune de la inceputul antrenamentelor de alergare urmand sfaturile unor sportivi legendari. Aceste lectii practice te ajuta sa iti imbunatatesti tehnica, sa previi accidentarile si sa progresezi in siguranta pe termen lung.",
-    "en": "Avoid common running mistakes at the start of your training by following advice from legendary athletes. These practical lessons help you improve your technique, prevent injuries, and progress safely in the long run.",
-    "fr": "Évitez les erreurs courantes de course au début de votre entraînement en suivant les conseils d'athlètes légendaires. Ces leçons pratiques vous aident à améliorer votre technique, à prévenir les blessures et à progresser en toute sécurité."
+    "ro": "Oamenii de stiinta au descoperit ca un compus puternic din ceaiul verde activeaza o cale de semnalizare care regleaza metabolismul, pofta de mancare si cresterea musculara. Testele sugereaza ca acest mecanism te poate ajuta sa controlezi zaharul din sange si sa limitezi acumularea de kilograme.",
+    "en": "Scientists discovered that a powerful compound in green tea activates a pathway regulating metabolism, appetite, and muscle growth. Tests suggest this mechanism can help you control blood sugar and limit weight gain.",
+    "fr": "Les scientifiques ont découvert qu'un composé puissant du thé vert active une voie régulant le métabolisme, l'appétit et la croissance musculaire. Des tests suggèrent que ce mécanisme peut vous aider à contrôler la glycémie et à limiter la prise de poids."
+   },
+   "src": "ScienceDaily",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261218221248.htm"
+  },
+  {
+   "b": {
+    "ro": "O schimbare simpla in program te ajuta sa adaugi kilometri la alergare",
+    "en": "This simple schedule change adds miles without overloading your week",
+    "fr": "Ce changement simple d'emploi du temps ajoute des kilomètres sans surcharger votre semaine"
+   },
+   "p": {
+    "ro": "Afla cum sa-ti faci loc pentru mai multi kilometri de alergare fara sa-ti suprasoliciti corpul. O reconfigurare inteligenta a calendarului de antrenament iti permite sa cresti volumul efortului mentinand in acelasi timp o recuperare optima pentru organismul tau.",
+    "en": "Learn how to make room for more running without overloading your body. A smart reconfiguration of your training calendar allows you to increase volume while keeping your recovery on track.",
+    "fr": "Apprenez à faire de la place pour plus de course à pied sans surcharger votre corps. Une reconfiguration intelligente de votre calendrier d'entraînement vous permet d'augmenter le volume tout en maintenant votre récupération."
    },
    "src": "Runner's World",
-   "url": "https://www.runnersworld.com/beginner/a74818193/running-advice-beginners/"
+   "url": "https://www.runnersworld.com/training/a74812077/how-to-add-running-day/"
   },
   {
    "b": {
-    "ro": "Obezitatea in randul adultilor a crescut in ultimul deceniu",
-    "en": "Adult obesity has risen over the past decade",
-    "fr": "L'obésité chez les adultes a augmenté au cours de la dernière décennie"
+    "ro": "Cum sa setezi obiective pentru noul an pe care sa le respecti",
+    "en": "How to set New Year's goals that stick",
+    "fr": "Comment fixer des objectifs de Nouvel An qui durent"
    },
    "p": {
-    "ro": "Un studiu recent arata ca peste jumatate dintre respondenti au fost clasificati ca supraponderali pe baza indicelui de masa corporala (IMC). Aceasta tendinta subliniaza importanta mentinerii unei alimentatii echilibrate si a activitatii fizice regulate pentru sanatatea ta pe termen lung.",
-    "en": "A recent survey shows that over half of respondents were classified as overweight based on their body mass index (BMI). This trend highlights the importance of maintaining a balanced diet and regular physical activity for your long-term health.",
-    "fr": "Une enquête récente montre qu'plus de la moitié des personnes interrogées étaient en surpoids selon leur indice de masse corporelle (IMC). Cette tendance souligne l'importance d'une alimentation équilibrée et d'une activité physique régulière pour votre santé."
-   },
-   "src": "BBC Health",
-   "url": "https://www.bbc.co.uk/news/articles/c6rrrzlpjgdqo?at_medium=RSS&at_campaign=rss"
-  },
-  {
-   "b": {
-    "ro": "Ce poti lua pentru disconfortul stomacal dupa mesele copioase",
-    "en": "What you can take for stomach discomfort after heavy meals",
-    "fr": "Ce que vous pouvez prendre pour l'inconfort gastrique"
-   },
-   "p": {
-    "ro": "Excesele alimentare pot duce la neplaceri gastrointestinale care iti afecteaza starea de bine si antrenamentele. O varietate de medicamente fara reteta te pot ajuta sa ameliorezi rapid disconfortul si sa revii la rutina ta normala.",
-    "en": "Overindulging in food can lead to gastrointestinal discomfort that affects your well-being and workouts. A variety of over-the-counter medications can help quickly relieve distress and get you back to your normal routine.",
-    "fr": "Les excès alimentaires peuvent entraîner des inconforts gastro-intestinaux qui affectent votre bien-être et vos entraînements. Une variété de médicaments en vente libre peut vous aider à soulager rapidement la détresse."
+    "ro": "Depasirea obstacolelor care iti ameninta rezolutiile de fitness si sanatate este dificila, dar exista strategii eficiente. Foloseste metode practice pentru a trece peste momentele de criza si pentru a-ti mentine motivatia pe termen lung.",
+    "en": "Pushing past roadblocks that threaten your fitness resolutions is tough, but effective strategies exist. Use practical methods to overcome difficult moments and maintain long-term motivation for your goals.",
+    "fr": "Surmonter les obstacles qui menacent vos résolutions de fitness est difficile, mais des stratégies efficaces existent. Utilisez des méthodes pratiques pour surmonter les moments difficiles et maintenir votre motivation."
    },
    "src": "NYT Well",
-   "url": "https://www.nytimes.com/2026/12/29/well/stomach-upset-holidays-meds-diarrhea-bloating.html"
+   "url": "https://www.nytimes.com/2027/01/01/well/goals-resolutions-new-years.html"
   }
  ]
 }
